@@ -124,6 +124,11 @@ struct ContentView: View {
                 Text("🥤  Milo  ×\(milo)  $\(Double(milo) * 1.5, specifier: "%.2f")")
                 Text("🍵  Teh  ×\(teh)  $\(Double(teh) * 1.2, specifier: "%.2f")")
                 Text("🍞  Kaya Toast  ×\(toast)  $\(Double(toast) * 2.0, specifier: "%.2f")")
+                Text("Total  $\(Double(milo) * 1.5 + Double(teh) * 1.2 + Double(toast) * 2.0, specifier: "%.2f")")
+                    .font(.title)
+                    .bold()
+                    .padding(.top, 8)
+                
             }
             .padding()
         }
